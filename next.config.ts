@@ -74,6 +74,8 @@ const EN_LEGACY: Array<[string, string]> = [
   ["ecobubble", "/proyectos/ecobubble/"],
   ["ferrall", "/proyectos/ferrall/"],
   ["paisanos-en", "/paisanos/"],
+  ["categoria/paisanos-en", "/paisanos/"],
+  ["speak-factor", "/speakfactor/"],
   ...["luis", "montse", "sarath", "olga", "mbacke"].map((slug): [string, string] => [`${slug}-en`, `/paisanos/${slug}/`]),
   ...["luis", "montse", "sarath", "mbacke", "fran", "katia", "demba", "alberto", "maria"].map((slug): [string, string] => [`${slug}-2`, `/paisanos/${slug}/`]),
   ["juan-english", "/paisanos/juan/"],
@@ -234,7 +236,8 @@ const nextConfig: NextConfig = {
       { source: "/page-sitemap.xml", destination: "/sitemap.xml", permanent: true },
       { source: "/post-sitemap.xml", destination: "/sitemap.xml", permanent: true },
       { source: "/wp-sitemap.xml", destination: "/sitemap.xml", permanent: true },
-      { source: "/en/:path+", destination: "/en/", permanent: true },
+      // Salvo búsquedas y feeds, que responden 410 en src/proxy.ts.
+      { source: "/en/:path((?!search(?:/|$))(?!(?:.*/)?feed(?:/|$)).+)", destination: "/en/", permanent: true },
       { source: "/ferrol", destination: "/agenda/", permanent: true },
       { source: "/ferrol/:path*", destination: "/agenda/:path*", permanent: true },
       { source: "/irse", destination: "/experiencias/", permanent: true },

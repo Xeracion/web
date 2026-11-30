@@ -49,7 +49,36 @@ function vieneDeLaWeb(request: NextRequest): boolean {
   }
 }
 
+// Restos del WordPress anterior que Google sigue rastreando (Search Console,
+// «Rastreada: actualmente sin indexar»): feeds, etiquetas, autores, archivos
+// por fecha, paginación, búsquedas y archivos de wp-content. No tienen
+// equivalente en la web, así que responden 410 (ya no existe, a diferencia
+// del 404, que puede ser temporal) para que Google los descarte antes. Las
+// URLs del WordPress con destino se redirigen en next.config.ts.
+const WORDPRESS_GONE = [
+  /(?:^|\/)feed(?:\/(?:rss2?|atom|rdf))?\/?$/,
+  /^\/(?:(?:gl|en)\/)?(?:search|etiqueta|tag|category|author|portfolio-category|portfolio)(?:\/|$)/,
+  /^\/wp-(?:content|includes|json|admin)(?:\/|$)/,
+  /^\/(?:wp-login|xmlrpc)\.php$/,
+  /^\/\d{4}\/(?:\d{2}\/)?(?:\d{2}\/)?$/,
+  /(?:^|\/)page\/\d+\/?$/,
+]
+
+function esRestoDeWordPress(request: NextRequest): boolean {
+  const { pathname, searchParams } = request.nextUrl
+  if (searchParams.has('s') || searchParams.has('term')) return true
+  return WORDPRESS_GONE.some((patron) => patron.test(pathname))
+}
+
+const GONE_HTML = `<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Esta página ya no existe · Xeración</title></head><body style="font-family:system-ui,sans-serif;max-width:36rem;margin:4rem auto;padding:0 1rem;line-height:1.5;color:#0E3A2F"><h1>Esta página era de la web anterior y ya no existe.</h1><p><a href="/" style="color:#0E3A2F">Ir a la portada</a> · <a href="/experiencias/" style="color:#0E3A2F">Ver las experiencias</a></p></body></html>`
+
 export function proxy(request: NextRequest) {
+  if (esRestoDeWordPress(request)) {
+    return new NextResponse(GONE_HTML, {
+      status: 410,
+      headers: { 'Content-Type': 'text/html; charset=utf-8', 'X-Robots-Tag': 'noindex', 'Cache-Control': 'public, max-age=86400' },
+    })
+  }
   if (request.method !== 'GET' || vieneDeLaWeb(request)) return NextResponse.next()
   if (BOTS.test(request.headers.get('user-agent') ?? '')) return NextResponse.next()
 
@@ -68,10 +97,20 @@ export function proxy(request: NextRequest) {
   return response
 }
 
-// Solo las páginas en castellano con versión en otro idioma (ver PAGE_PAIRS),
-// sin las peticiones internas de Next (prefetch y RSC).
+// Las páginas en castellano con versión en otro idioma (ver PAGE_PAIRS), sin
+// las peticiones internas de Next (prefetch y RSC), y los restos del
+// WordPress (ver WORDPRESS_GONE).
 export const config = {
   matcher: [
+    '/:path*/feed/:rest*',
+    '/:path*/page/:n(\\d+)/',
+    '/:year(\\d{4})/:rest*',
+    '/(search|etiqueta|tag|category|author|portfolio-category|portfolio)/:path*',
+    '/(gl|en)/(search|etiqueta|tag|category|author|portfolio-category|portfolio)/:path*',
+    '/(wp-content|wp-includes|wp-json|wp-admin)/:path*',
+    '/(wp-login\\.php|xmlrpc\\.php)',
+    { source: '/:path*', has: [{ type: 'query', key: 's' }] },
+    { source: '/:path*', has: [{ type: 'query', key: 'term' }] },
     {
       source: '/((?:agenda|experiencias|nosotros|nosotros/equipo)?/?)',
       missing: [
