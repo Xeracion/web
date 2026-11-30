@@ -15,7 +15,11 @@ import { faqNode, pageGraph } from '@/lib/schema'
 import styles from './page.module.css'
 
 export function generateMetadata(): Metadata {
-  return buildPageMetadata({ title: 'Preguntas frecuentes', description: pagePreguntasEs.intro, path: '/preguntas/' })
+  return buildPageMetadata({
+    title: 'Preguntas frecuentes antes de irte a Europa',
+    description: 'Quién va, cómo se elige, billetes, fechas y lo que nadie te cuenta: lo que conviene saber antes de tu primer intercambio, curso o voluntariado.',
+    path: '/preguntas/',
+  })
 }
 
 export default function PreguntasPage() {

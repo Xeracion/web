@@ -14,7 +14,11 @@ import { buildPageMetadata } from '@/lib/metadata'
 import styles from './page.module.css'
 
 export function generateMetadata(): Metadata {
-  return buildPageMetadata({ title: 'Speak Factor', description: pageSpeakFactorEs.heroText, path: '/speakfactor/' })
+  return buildPageMetadata({
+    title: 'Speak Factor: oratoria en inglés gratis en Ferrol',
+    description: 'Curso gratuito de oratoria en inglés para gente joven de Ferrol, desde 2017: improvisación, discurso y comunicación no verbal con juegos y ejercicios.',
+    path: '/speakfactor/',
+  })
 }
 
 export default function SpeakFactorPage() {

@@ -14,7 +14,11 @@ import { HowToArrive } from './_sections/HowToArrive'
 import { MentoresCallout } from './_sections/MentoresCallout'
 
 export function generateMetadata(): Metadata {
-  return buildPageMetadata({ title: 'Agenda', description: pageFerrolEs.heroText, path: '/agenda/' })
+  return buildPageMetadata({
+    title: 'Planes semanales en la Casa da Xuventude de Ferrol',
+    description: 'Juegos sin móvil, arte, música en directo y noches con gente de otros países, casi siempre de martes a jueves a las 20:00. Y casi todo gratis.',
+    path: '/agenda/',
+  })
 }
 
 export default async function FerrolPage() {

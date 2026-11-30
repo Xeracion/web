@@ -12,7 +12,11 @@ import { Testimonios } from './_sections/Testimonios'
 import { Why } from './_sections/Why'
 
 export async function generateMetadata(): Promise<Metadata> {
-  return buildPageMetadata({ title: 'Mentores', description: pageMentoresContent.heroText, path: '/mentores/' })
+  return buildPageMetadata({
+    title: 'Hazte mentor de un voluntario europeo en Ferrol',
+    description: 'Acompaña a gente joven de Europa que pasa entre 2 y 10 meses de voluntariado en Ferrol y ayúdala a instalarse en la ciudad. Viaja sin salir de casa.',
+    path: '/mentores/',
+  })
 }
 
 export default function MentoresPage() {

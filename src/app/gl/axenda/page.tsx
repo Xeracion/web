@@ -15,7 +15,12 @@ import { buildPageMetadata } from '@/lib/metadata'
 export const revalidate = 300
 
 export function generateMetadata(): Metadata {
-  return buildPageMetadata({ title: 'Axenda', description: pageFerrolGl.heroText, locale: 'gl_ES', path: '/gl/axenda/' })
+  return buildPageMetadata({
+    title: 'Plans semanais na Casa da Xuventude de Ferrol',
+    description: 'Xogos sen móbil, arte, música en directo e noites con xente doutros países, case sempre de martes a xoves ás 20:00. E case todo de balde.',
+    locale: 'gl_ES',
+    path: '/gl/axenda/',
+  })
 }
 
 export default async function AxendaPage() {

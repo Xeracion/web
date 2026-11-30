@@ -20,7 +20,12 @@ import { nosotrosTestimonialsEs } from '@/content/nosotros'
 import { buildPageMetadata } from '@/lib/metadata'
 
 export function generateMetadata(): Metadata {
-  return buildPageMetadata({ title: 'Nós', description: pageNosotrosGl.heroText, locale: 'gl_ES', path: '/gl/nos/' })
+  return buildPageMetadata({
+    title: 'Quen somos: colectivo xuvenil de Ferrol',
+    description: 'Dende 2013 preparamos experiencias para que a xente nova saia, aprenda e coñeza xente, e proxectos que lle fan falta á comunidade. Sen ánimo de lucro.',
+    locale: 'gl_ES',
+    path: '/gl/nos/',
+  })
 }
 
 // As citas son palabras reais de persoas: van no seu idioma orixinal.

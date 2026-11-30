@@ -12,9 +12,9 @@ import styles from './page.module.css'
 
 export function generateMetadata(): Metadata {
   return buildPageMetadata({
-    title: 'Experiencias',
+    title: 'Experiencias para gente joven en Ferrol y Europa',
     description:
-      'El catálogo de experiencias de Xeración: caminos, aventura, vivir fuera, intercambios, planes locales y naturaleza. Unas las pagas tú, otras están financiadas.',
+      'Caminos, aventura, intercambios, vivir fuera, planes locales y naturaleza. Unas las pagas tú y otras las financia Europa. Mira qué hay abierto ahora.',
     path: '/experiencias/',
   })
 }

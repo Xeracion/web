@@ -22,7 +22,11 @@ import { Valores } from './_sections/Valores'
 import { VoluntariosHistoricos } from './_sections/VoluntariosHistoricos'
 
 export async function generateMetadata(): Promise<Metadata> {
-  return buildPageMetadata({ title: 'Nosotros', description: pageNosotrosEs.heroText, path: '/nosotros/' })
+  return buildPageMetadata({
+    title: 'Quiénes somos: colectivo juvenil de Ferrol',
+    description: 'Desde 2013 preparamos experiencias para que la gente joven salga, aprenda y conozca gente, y proyectos que le hacen falta a la comunidad. Sin ánimo de lucro.',
+    path: '/nosotros/',
+  })
 }
 
 export default function NosotrosPage() {

@@ -12,7 +12,11 @@ import { Podcast } from './_components/Podcast'
 import styles from './page.module.css'
 
 export function generateMetadata(): Metadata {
-  return buildPageMetadata({ title: 'Paisanos', description: pagePaisanosEs.intro, path: '/paisanos/' })
+  return buildPageMetadata({
+    title: 'Paisanos: entrevistas a gente de Ferrol',
+    description: 'Las vidas de los ferrolanos normales: gente de a pie, como tú, con sus sueños y preocupaciones. Doce entrevistas hechas por Xeración.',
+    path: '/paisanos/',
+  })
 }
 
 export default function PaisanosPage() {

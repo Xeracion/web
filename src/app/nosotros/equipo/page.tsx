@@ -10,7 +10,11 @@ import { buildPageMetadata } from '@/lib/metadata'
 import styles from './page.module.css'
 
 export function generateMetadata(): Metadata {
-  return buildPageMetadata({ title: 'Equipo', description: pageEquipoEs.intro, path: '/nosotros/equipo/' })
+  return buildPageMetadata({
+    title: 'Equipo y voluntariado europeo en Ferrol',
+    description: 'Desde 2013, más de 120 personas de más de 15 países han hecho Xeración. Conoce a quien coordina y a quienes hacen ahora su voluntariado en Ferrol.',
+    path: '/nosotros/equipo/',
+  })
 }
 
 // Estructura de anthropic.com/company/leadership: cabecera a dos columnas

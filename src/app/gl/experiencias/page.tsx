@@ -11,9 +11,9 @@ import { buildPageMetadata } from '@/lib/metadata'
 
 export function generateMetadata(): Metadata {
   return buildPageMetadata({
-    title: 'Experiencias',
+    title: 'Experiencias para xente nova en Ferrol e Europa',
     description:
-      'O catálogo de experiencias de Xeración: camiños, aventura, vivir fóra, intercambios, plans locais e natureza. Unhas págalas ti, outras están financiadas.',
+      'Camiños, aventura, intercambios, vivir fóra, plans locais e natureza. Unhas págalas ti e outras finánciaas Europa. Mira que hai aberto agora.',
     locale: 'gl_ES',
     path: '/gl/experiencias/',
   })
