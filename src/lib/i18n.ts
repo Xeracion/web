@@ -60,7 +60,10 @@ const TEACHER_PATHS = new Set(TEACHER_ROUTES.map((route) => route.path))
 export const HOME_HREF: Record<Locale, string> = { es: '/', gl: '/gl/', en: '/en/' }
 
 function withTrailingSlash(path: string) {
-  return path.endsWith('/') ? path : `${path}/`
+  // Al prerenderizar la portada, Next.js entrega la ruta como «/index»: sin
+  // esto, el selector de idioma del HTML que lee Google enlaza a /index/.
+  const clean = path.replace(/(^|\/)index\/?$/, '$1') || '/'
+  return clean.endsWith('/') ? clean : `${clean}/`
 }
 
 export function localeFromPath(pathname: string): Locale {
