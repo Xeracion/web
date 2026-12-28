@@ -23,7 +23,7 @@ interface PhotoPlaceholderProps extends Omit<HTMLAttributes<HTMLDivElement>, 'ch
   aspectRatio?: string
   radius?: 'lg' | 'xl'
   sizes?: string
-  /** Calidad de compresión de next/image (75 por defecto; 90 en cabeceras). */
+  /** Calidad de compresión de next/image (por defecto, la de next.config.ts). */
   quality?: number
 }
 

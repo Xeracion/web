@@ -61,7 +61,7 @@ export default async function HistoriaPage({ params }: PageProps) {
               fill
               priority
               quality={90}
-              sizes="(min-width: 1200px) 1136px, 100vw"
+              sizes="100vw"
             />
           </div>
         </Container>
@@ -90,7 +90,7 @@ export default async function HistoriaPage({ params }: PageProps) {
           <div className={styles.gallery}>
             {historia.gallery.map((photo) => (
               <div key={photo.src} className={styles.galleryPhoto}>
-                <Image src={photo.src} alt={photo.alt} fill quality={90} sizes="(min-width: 1024px) 33vw, 100vw" />
+                <Image src={photo.src} alt={photo.alt} fill quality={90} sizes="(min-width: 1024px) 50vw, 100vw" />
               </div>
             ))}
           </div>

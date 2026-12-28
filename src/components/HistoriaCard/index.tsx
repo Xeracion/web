@@ -16,7 +16,7 @@ export function HistoriaCard({ historia }: HistoriaCardProps) {
     <Link href={`/${historia.slug}/`} className={styles.card}>
       <div className={styles.photo}>
         {historia.image ? (
-          <Image src={historia.image} alt={historia.imageAlt ?? ''} fill sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw" />
+          <Image src={historia.image} alt={historia.imageAlt ?? ''} fill sizes="(min-width: 1024px) 40vw, 100vw" />
         ) : (
           <span className={styles.initial} aria-hidden="true">
             {historia.name.charAt(0)}

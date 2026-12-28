@@ -81,7 +81,7 @@ export default function SpeakFactorViPage() {
         <div className={styles.gallery}>
           {page.gallery.map((photo) => (
             <div key={photo.src} className={styles.photo}>
-              <Image src={photo.src} alt={photo.alt} fill sizes="(min-width: 1024px) 25vw, 50vw" />
+              <Image src={photo.src} alt={photo.alt} fill sizes="(min-width: 1024px) 50vw, 100vw" />
             </div>
           ))}
         </div>

@@ -57,7 +57,7 @@ function Bio({ member, locale }: { member: TeamMember; locale: TeamLocale }) {
 function PersonRow({ member, locale }: { member: TeamMember; locale: TeamLocale }) {
   return (
     <article className={styles.row}>
-      <Photo member={member} locale={locale} sizes="(min-width: 1024px) 280px, (min-width: 768px) 40vw, 100vw" />
+      <Photo member={member} locale={locale} sizes="(min-width: 1024px) 440px, (min-width: 768px) 40vw, 100vw" />
       <div className={styles.rowText}>
         {member.role && <p className={styles.role}>{member.role}</p>}
         <h3 className={styles.name}>
@@ -78,7 +78,7 @@ function PersonRow({ member, locale }: { member: TeamMember; locale: TeamLocale 
 function PersonTile({ member, locale }: { member: TeamMember; locale: TeamLocale }) {
   return (
     <article className={styles.tile}>
-      <Photo member={member} locale={locale} sizes="(min-width: 1024px) 180px, (min-width: 768px) 30vw, 50vw" />
+      <Photo member={member} locale={locale} sizes="(min-width: 1024px) 290px, (min-width: 768px) 30vw, 50vw" />
       {member.role && <p className={styles.role}>{member.role}</p>}
       <h3 className={styles.tileName}>
         {member.name}

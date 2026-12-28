@@ -80,7 +80,7 @@ export function HeroSplit({
           image={image}
           alt={imageAlt}
           label={imageLabel}
-          sizes="100vw"
+          sizes="(max-width: 768px) 120vw, 100vw"
           quality={90}
           className={`${styles.photo} xr-hero-photo`}
           style={{ aspectRatio: 'auto', borderRadius: 0, '--photo-focus': imageFocus } as CSSProperties}

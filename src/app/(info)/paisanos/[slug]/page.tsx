@@ -103,7 +103,7 @@ export default async function PaisanoPage({ params }: PageProps) {
             alt={paisano.imageAlt}
             fill
             priority
-            sizes="(min-width: 1200px) 1136px, 100vw"
+            sizes="100vw"
             style={{ objectPosition: paisano.imageFocus }}
           />
         </div>
