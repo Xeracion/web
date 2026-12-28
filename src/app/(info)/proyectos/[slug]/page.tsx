@@ -113,7 +113,7 @@ export default async function ProyectoPage({ params }: PageProps) {
         <Container as="section" className={styles.galleryWrap}>
           <h2>Así fue.</h2>
           <div className={styles.gallery}>
-            {proyecto.galeria.map((photo, i) => (
+            {proyecto.galeria.map((photo) => (
               <div key={photo.src} className={styles.photo}>
                 {/* La primera de cada cinco ocupa dos columnas: se pide al doble de ancho. */}
                 <Image
@@ -121,7 +121,7 @@ export default async function ProyectoPage({ params }: PageProps) {
                   alt={photo.alt}
                   fill
                   quality={90}
-                  sizes={i % 5 === 0 ? '(min-width: 1024px) 50vw, 100vw' : '(min-width: 1024px) 25vw, 50vw'}
+                  sizes="(min-width: 1024px) 50vw, 100vw"
                 />
               </div>
             ))}

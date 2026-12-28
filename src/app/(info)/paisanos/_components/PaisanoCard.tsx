@@ -13,7 +13,7 @@ export function PaisanoCard({ paisano, number, wide = false }: { paisano: Paisan
           src={paisano.image}
           alt={paisano.imageAlt}
           fill
-          sizes="(min-width: 1024px) 40vw, (min-width: 768px) 50vw, 100vw"
+          sizes="100vw"
           style={{ objectPosition: paisano.imageFocus }}
         />
         {number ? (
