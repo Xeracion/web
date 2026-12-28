@@ -16,7 +16,7 @@ export const pageSpeakFactorEs = {
   videosLinkLabel: 'Ver los vídeos',
   facts: [
     { label: 'Dónde', value: 'Casa da Xuventude · Rúa Almendra 9' },
-    { label: 'Cuándo', value: 'Martes alternos · 19:00' },
+    { label: 'Cuándo', value: 'Martes alternos · 20:00' },
     { label: 'Precio', value: 'Gratis' },
     { label: 'Idioma', value: 'Inglés' },
   ] satisfies StatItem[],

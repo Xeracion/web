@@ -105,7 +105,7 @@ export const pageNosotrosEn = {
   iniciativas: [
     { icon: '🏡', name: 'Das Nest', description: 'Our accommodation for volunteers in Ferrol, designed and run by people who have been here before.', url: 'https://dasnest.es', colorScheme: 'blue' },
     { icon: '🌿', name: 'Building Nature', description: 'Environmental volunteering around Ferrol: clean-ups, nature restoration and awareness.', colorScheme: 'green' },
-    { icon: '🎤', name: 'Speak Factor', description: 'Free public speaking course in English since 2017. Every other Tuesday at 19:00 at the Casa da Xuventude.', url: '/speakfactor/', colorScheme: 'orange' },
+    { icon: '🎤', name: 'Speak Factor', description: 'Free public speaking course in English since 2017. Every other Tuesday at 20:00 at the Casa da Xuventude.', url: '/speakfactor/', colorScheme: 'orange' },
     { icon: '🎙️', name: 'Paisanos', description: 'Stories of people from Ferrol, in portraits and a podcast. Ordinary people with dreams and struggles that will sound familiar.', url: '/paisanos/', colorScheme: 'blue' },
   ] satisfies Initiative[],
   puertasHeading: 'Where do you want to start?',

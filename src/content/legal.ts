@@ -26,7 +26,7 @@ const cif = pageNosotrosEs.legalCif
 const domicilio = `Casa da Xuventude, ${pageNosotrosEs.legalAddress} (A Coruña)`
 const email = siteSettings.email
 
-export const LEGAL_UPDATED = 'Última actualización: noviembre de 2026.'
+export const LEGAL_UPDATED = 'Última actualización: diciembre de 2026.'
 
 export const avisoLegal: LegalPage = {
   slug: 'aviso-legal',
@@ -78,7 +78,7 @@ export const privacidad: LegalPage = {
   slug: 'privacidad',
   title: 'Política de privacidad',
   heading: 'Tus datos, con cuidado.',
-  intro: 'Qué datos personales tratamos cuando usas esta web o nos escribes, y qué derechos tienes.',
+  intro: 'Qué datos personales tratamos cuando usas esta web, nos escribes o nos llamas, y qué derechos tienes.',
   sections: [
     {
       heading: 'Responsable',
@@ -89,6 +89,7 @@ export const privacidad: LegalPage = {
       paragraphs: [
         'Esta web no tiene formularios propios ni registro de usuarios. Solo tratamos los datos que tú decides darnos:',
         '**Si nos escribes** por correo electrónico o por WhatsApp, usamos tu nombre, tu contacto y lo que nos cuentes para responderte.',
+        '**Si nos llamas por teléfono**, puede atenderte un asistente virtual con inteligencia artificial, que se identifica al empezar. Tratamos tu número, tu voz y lo que nos cuentes para responderte, pasarte con la persona adecuada o tomar un recado. La llamada puede grabarse y transcribirse para eso. Si prefieres hablar con una persona, puedes pedirlo en cualquier momento.',
         '**Si rellenas uno de nuestros formularios** (por ejemplo, el de mentores o el de empresas), los datos que pongas sirven para gestionar tu solicitud. Esos formularios están alojados en Typeform.',
         '**Al visitar la web**, el servidor que la aloja registra datos técnicos de cada visita, como la dirección IP o el navegador, para que la web funcione y sea segura. No los usamos para identificarte ni para hacer estadísticas.',
       ],
@@ -96,7 +97,7 @@ export const privacidad: LegalPage = {
     {
       heading: 'Por qué podemos tratarlos',
       paragraphs: [
-        'Porque nos los das para que te respondamos o para participar en algo (tu consentimiento y, si te apuntas, la relación que se crea), y por nuestro interés legítimo en que la web funcione de forma segura.',
+        'Porque nos los das para que te respondamos o para participar en algo (tu consentimiento y, si te apuntas, la relación que se crea), y por nuestro interés legítimo en atender bien las llamadas y en que la web funcione de forma segura.',
       ],
     },
     {
@@ -108,7 +109,7 @@ export const privacidad: LegalPage = {
     {
       heading: 'Quién más los ve',
       paragraphs: [
-        'No vendemos ni cedemos tus datos. Para funcionar usamos algunos proveedores que pueden tratarlos en nuestro nombre: Vercel (alojamiento de la web), Google (correo electrónico), Typeform (formularios) y WhatsApp, si eliges escribirnos por ahí. Algunos están fuera de la Unión Europea y trabajan con las garantías que exige la normativa europea.',
+        'No vendemos ni cedemos tus datos. Para funcionar usamos algunos proveedores que pueden tratarlos en nuestro nombre: Vercel (alojamiento de la web), Google (correo electrónico), Typeform (formularios), WhatsApp, si eliges escribirnos por ahí, y los proveedores de telefonía y del asistente de voz, si nos llamas. Algunos están fuera de la Unión Europea y trabajan con las garantías que exige la normativa europea.',
       ],
     },
     {

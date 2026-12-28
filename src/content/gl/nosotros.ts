@@ -142,7 +142,7 @@ export const pageNosotrosGl = {
   iniciativas: [
     { icon: '🏡', name: 'Das Nest', description: 'O noso espazo de aloxamento para o voluntariado en Ferrol, pensado e xestionado por quen xa pasou por aquí.', url: 'https://dasnest.es', colorScheme: 'blue' },
     { icon: '🌿', name: 'Building Nature', description: 'Voluntariado ambiental na comarca de Ferrol: limpezas, restauración da natureza e sensibilización.', colorScheme: 'green' },
-    { icon: '🎤', name: 'Speak Factor', description: 'Curso gratuíto de oratoria en inglés dende 2017. Martes alternos ás 19:00 na Casa da Xuventude.', url: '/speakfactor/', colorScheme: 'orange' },
+    { icon: '🎤', name: 'Speak Factor', description: 'Curso gratuíto de oratoria en inglés dende 2017. Martes alternos ás 20:00 na Casa da Xuventude.', url: '/speakfactor/', colorScheme: 'orange' },
     { icon: '🎙️', name: 'Paisanos', description: 'Historias de veciños e veciñas de Ferrol, en retratos e en podcast. Xente do común con soños e loitas que seguro che soan.', url: '/paisanos/', colorScheme: 'blue' },
   ] satisfies Initiative[],
   puertasHeading: 'Por onde queres comezar?',

@@ -34,7 +34,7 @@ export const pageFerrolEs = {
 // Días y horas tal como están en el Google Calendar (noviembre de 2026).
 export const fixedProgramsEs: FixedProgram[] = [
   // Los martes se alternan Speak Factor y Jam Session.
-  { name: 'Speak Factor', schedule: 'Martes alternos · 20:00', description: 'Oratoria e improvisación en inglés, con juegos y retos. De 18 a 30 años.', href: '/speakfactor/' },
+  { name: 'Speak Factor', schedule: 'Martes alternos · 20:00', description: 'Oratoria e improvisación en inglés, con juegos y retos. Hasta 30 años.', href: '/speakfactor/' },
   { name: 'Jam Session', schedule: 'Martes alternos · 20:00', description: 'Música en directo: trae tu instrumento o ven a escuchar.' },
   { name: 'ARTholics', schedule: 'Miércoles · 20:00', description: 'Lápices, pinceles, ganchillo y buena compañía.' },
   { name: 'Offline Club', schedule: 'Jueves · 20:00', description: 'Prohibido el móvil, obligatorio el pique: billar, futbolín y juegos de mesa.' },
@@ -44,6 +44,6 @@ export const fixedProgramsEs: FixedProgram[] = [
 export const ferrolFaqsEs: Faq[] = [
   { question: '¿Hay que apuntarse?', answer: 'No. Casi todo es gratis y basta con venir. Si algún plan tiene plazas limitadas, lo verás en la agenda.' },
   { question: '¿Hay que ser de Xeración?', answer: 'No. Ven cuando quieras. Si te gusta y quieres implicarte, luego hablamos.' },
-  { question: '¿Qué edad hay que tener?', answer: 'Entre 18 y 30.' },
+  { question: '¿Qué edad hay que tener?', answer: 'Los planes están pensados para gente de 18 a 30 años, pero si eres menor también puedes venir.' },
   { question: '¿Puedo proponer una actividad?', answer: 'Sí. Coméntalo en cualquier plan, escríbenos por WhatsApp o Instagram, o pásate por la oficina de lunes a viernes, de 10:00 a 14:00.' },
 ]
